@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #1B3A2D;
+    --accent: #C8965A;
+    --background: #FAF8F5;
+  }
+}
